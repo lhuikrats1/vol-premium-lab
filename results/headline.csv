@@ -1,0 +1,27 @@
+number,value
+first entry,2019-06-22
+last entry,2026-09-18
+months,80
+straddles traded or ranked,72262
+names per month (median),919
+"median spread, every name",0.24046531216220135
+"median spread, after filters",0.1378615510653835
+break-even share of spread (no fees),0.21749353854942446
+break-even share of spread (with fees),0.17539051480373155
+SPY median spread,0.004485993713532534
+SPY implied > realized (share of days),0.6817102137767221
+SPY implied minus realized (vol points),0.2585193982581156
+SPY short straddle mid mean,0.038017134363079325
+SPY short straddle mid t,0.2953984550042551
+SPY short straddle mid sharpe,0.11665681545924915
+SPY short straddle mid worst,-8.648168431065502
+SPY short straddle net mean,0.03451625584218744
+SPY short straddle net t,0.2680299190759965
+SPY short straddle net sharpe,0.10591097526101687
+SPY short straddle net worst,-8.651513538104258
+SPY months,83
+SPY short straddle net win rate,0.6024096385542169
+SPY short straddle net median,0.2852413094629698
+SPY short straddle net mean without worst month,0.14044344845129045
+"exploratory: long-short at mid, best month",1.577849217379336
+exploratory: long-short at mid without best 3 months,0.0030369047215442107
