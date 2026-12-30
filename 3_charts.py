@@ -33,7 +33,7 @@ def dollars(value, decimals):
 def then_vs_now(table):
     now = table[table.test.str.startswith("PRIMARY")].set_index("costs")["mean"] * 100
     groups = [("Goyal & Saretto draft\n1996 to 2005", 21.9, 4.1),
-              ("Your data\nJun 2019 to Oct 2026", now["none (mid)"], now["full spread + fees"])]
+              ("My data\nJun 2019 to Oct 2026", now["none (mid)"], now["full spread + fees"])]
     fig, ax = new_chart("An edge that once made 22% a month on paper is mostly gone",
                         "Average monthly return, long cheap-vol straddles and short expensive-vol straddles")
     for i, (_, mid, net) in enumerate(groups):
